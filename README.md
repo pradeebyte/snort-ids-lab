@@ -24,6 +24,19 @@ flowchart LR
 | **Total** | | **6012** | **29** |
 
 Alert volume fell by over 99% with all five detections kept. Both counts come from replaying the same packet capture.
+## Evidence
+
+**Alerts in Snort**
+![Snort alerts](screenshots/2-snort-alerts.png)
+
+**Before tuning**
+![Counts before tuning](screenshots/4-before-tuning.png.png)
+
+**After tuning**
+![Counts after tuning](screenshots/5-after-tuning.png.png)
+
+**Packet evidence: Xmas scan in Wireshark**
+![Xmas scan packets](screenshots/8-wireshark-xmas.png)
 
 ## Run it
 
